@@ -1,0 +1,28 @@
+# Copy this file to .env.local in your project root
+
+# Database
+DATABASE_URL="file:./dev.db"
+
+# NextAuth
+SECRET="your-secret-key-here"
+NEXTAUTH_URL="http://localhost:3000"
+
+# Alpaca Trading API
+ALPACA_API_KEY="your-alpaca-api-key"
+ALPACA_SECRET_KEY="your-alpaca-secret-key"
+ALPACA_BASE_URL="https://paper-api.alpaca.markets"
+
+# OpenAI (for AI-powered analysis)
+OPENAI_API_KEY="your-openai-api-key"
+
+# Site Configuration
+SITE_URL="http://localhost:3000"
+SITE_NAME="Stock Picker Pro"
+AUTHOR_NAME="Stock Picker Team"
+
+# Email Configuration (optional)
+EMAIL_SERVER_HOST=""
+EMAIL_SERVER_PORT=""
+EMAIL_SERVER_USER=""
+EMAIL_SERVER_PASSWORD=""
+EMAIL_FROM=""
